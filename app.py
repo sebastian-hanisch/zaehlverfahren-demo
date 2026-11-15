@@ -85,7 +85,7 @@ with st.container(key="kopf"):
 st.markdown(
     """
 **Welches Zählverfahren nimmt man?** Die Stücke 1 bis 15 haben **Verfahren** gebaut: Tabelle und Rekursion, Transfermatrix, erzeugende Funktion, Siebformel, Burnside, Frontier-Diagramm, Tutte-Polynom, Schätzer. Hier laufen sie auf **denselben Aufgaben** nebeneinander, mit **einem gemeinsamen Zähler** für den Aufwand
-(Zahl der **Grundschritte** mit einer Obergrenze, dem **Budget**; jedes Verfahren zählt seine eigene Einheit), und wo mindestens zwei Verfahren im Budget liegen (26 von 45 Zellen), wird die Zahl gegen die anderen Verfahren der Zeile geprüft. In diesen Familien gibt es **kein bestes Verfahren**: die Wahl hängt an der **Struktur** (Baukasten, Symmetrie, Nebenbedingung), an der **Frage** (nur die Zahl, die Liste aller Vertreter, ein Polynom für viele Parameter)
+(Zahl der **Grundschritte** mit einer Obergrenze, dem **Budget**; jedes Verfahren zählt seine eigene Einheit), und wo mindestens zwei Verfahren im Budget liegen (26 von 45 Zellen), wird die Zahl gegen die anderen Verfahren der Zeile geprüft. In diesen Familien gibt es **kein bestes Verfahren**: die Wahl hängt an der **Struktur** (aus Teilen zusammensetzbar, Symmetrie, Nebenbedingung), an der **Frage** (nur die Zahl, die Liste aller Vertreter, ein Polynom für viele Parameter)
 und an der **Größe**; in den meisten Familien wechselt der Gewinner mit der Größe (nicht bei den Halsketten), ein schneller Gewinner kann **falsch** sein, und manchmal geht nichts mehr.
 
 Weiter unten: **fünf Experimente** (**🔬**), eine **🎲 Spielwiese**, **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
