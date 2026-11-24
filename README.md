@@ -97,7 +97,7 @@ Jede Zahl steht in `tests/test_claims.py`, `tests/test_verdicts.py`, `tests/test
 
 ## Bewusst nicht umgesetzt
 
-- **Automatische Auswahl in einem Löser (Algorithm Selection) und Lernen der Auswahl aus Daten:** nur genannt; das Regelwerk ist handgeschrieben.
+- **Automatische Auswahl in einem Löser (Algorithm Selection) und Lernen der Auswahl aus Daten:** nur genannt; das Regelwerk ist fest vorgegeben.
 - **Zeitmessung auf Hardware, Parallelisierung:** die Demo misst Schritte.
 - **Meet-in-the-middle, Baumzerlegungen (Härte-Linie), Kasteleyn mit exakter Arithmetik:** nur genannt.
 - **Verwandte Demos:** alle fünfzehn Vorgänger (jede Familie verweist auf ihre Stücke), `verfahrensvergleich-demo` (derselbe Aufbau in der Inverse-Linie), `graph-coloring-demo`, `random-spanning-tree-demo`, `branch-bound-demo`, `dynamic-programming-demo`; nur Verweise.
